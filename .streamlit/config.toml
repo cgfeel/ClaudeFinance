@@ -1,0 +1,3 @@
+[client]
+# 关闭 Streamlit 自带的页面导航，使用 app.py 自定义的 sidebar 导航
+showSidebarNavigation = false
